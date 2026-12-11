@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+optuna
+scipy
+pandas
+numpy
+matplotlib
+huggingface_hub
+jupyter
